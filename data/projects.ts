@@ -47,13 +47,13 @@ export const categories: {
     tech: withSkills(["React", "Vue", "Laravel", "CMS"], "Web"),
     filters: ["Laravel", "Next.js", "CMS"],
   },
-  {
-    id: "blockchain",
-    title: "Blockchain",
-    blurb: "Web3 platforms, dApps and smart-contract powered products on Ethereum and Polygon.",
-    tech: skillsOf("Blockchain"),
-    filters: [],
-  },
+  // {
+  //   id: "blockchain",
+  //   title: "Blockchain",
+  //   blurb: "Web3 platforms, dApps and smart-contract powered products on Ethereum and Polygon.",
+  //   tech: skillsOf("Blockchain"),
+  //   filters: [],
+  // },
   // {
   //   id: "cyber",
   //   title: "Cyber",
