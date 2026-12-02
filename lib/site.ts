@@ -17,7 +17,7 @@ export const navLinks = [
 
 export const contacts = {
   telegram: { url: "https://t.me/avagru0617" },
-  github: { url: "https://github.com/bcExpt1123" },
+  github: { url: "https://github.com/Omnifex-dev" },
   email: { url: "tshingen821@gmail.com" },
 };
 
