@@ -54,20 +54,20 @@ export const categories: {
     tech: skillsOf("Blockchain"),
     filters: [],
   },
-  {
-    id: "cyber",
-    title: "Cyber",
-    blurb: "Security testing, network analysis, secrets management and hardened authentication for apps and infrastructure.",
-    tech: skillsOf("Cybersecurity"),
-    filters: [],
-  },
-  {
-    id: "android",
-    title: "Android",
-    blurb: "Native and cross-platform mobile apps with Kotlin, Java, Flutter and React Native, backed by Firebase.",
-    tech: skillsOf("Android"),
-    filters: [],
-  },
+  // {
+  //   id: "cyber",
+  //   title: "Cyber",
+  //   blurb: "Security testing, network analysis, secrets management and hardened authentication for apps and infrastructure.",
+  //   tech: skillsOf("Cybersecurity"),
+  //   filters: [],
+  // },
+  // {
+  //   id: "android",
+  //   title: "Android",
+  //   blurb: "Native and cross-platform mobile apps with Kotlin, Java, Flutter and React Native, backed by Firebase.",
+  //   tech: skillsOf("Android"),
+  //   filters: [],
+  // },
 ];
 
 /*
