@@ -2,7 +2,7 @@ import PageHeader from "@/components/PageHeader";
 import ProjectSection from "@/components/ProjectSection";
 import { categories, projectImage, projects, projectsIn } from "@/data/projects";
 
-const shownCategories = categories.filter((c) => c.id !== "android");
+const shownCategories = categories.filter((c) => ["android", "blockchain", "cyber"].includes(c.id) === false);
 
 export default function ProjectsSection() {
   return (
