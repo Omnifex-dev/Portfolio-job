@@ -79,15 +79,15 @@ export const categories: {
  */
 export const projects: Project[] = [
   // AI · RAG
-  {
-    title: "Glean",
-    url: "https://livingbrain.com/",
-    image: "/assets/images/AI/livingbrain.png",
-    description: "Enterprise AI search that retrieves across company apps to ground answers in internal knowledge.",
-    category: "ai",
-    viewState: true,
-    tech: ["RAG"],
-  },
+  // {
+  //   title: "Glean",
+  //   url: "https://livingbrain.com/",
+  //   image: "/assets/images/AI/livingbrain.png",
+  //   description: "Enterprise AI search that retrieves across company apps to ground answers in internal knowledge.",
+  //   category: "ai",
+  //   viewState: true,
+  //   tech: ["RAG"],
+  // },
 
   // AI · AI Chatbot
   {
